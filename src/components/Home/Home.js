@@ -28,7 +28,8 @@ function Home() {
               </h1>
 
               <h1 className="heading-name">
-                I'M <strong className="main-name gradient-text">{personal.name}</strong>
+                <span className="heading-name-prefix">I'M</span>{" "}
+                <strong className="main-name gradient-text">{personal.name}</strong>
               </h1>
 
               <p className="hero-title">{personal.title}</p>
