@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/Arefur/static/css/main.1dbde989.css",
-    "main.js": "/Arefur/static/js/main.be941c51.js",
+    "main.css": "/Arefur/static/css/main.94381542.css",
+    "main.js": "/Arefur/static/js/main.0bc8af8c.js",
     "static/js/415.fb51c11d.chunk.js": "/Arefur/static/js/415.fb51c11d.chunk.js",
     "static/js/787.35dd0f9c.chunk.js": "/Arefur/static/js/787.35dd0f9c.chunk.js",
     "static/media/pre.svg": "/Arefur/static/media/pre.d4812f51c8c80976eaab.svg",
     "static/media/hero-neutral.svg": "/Arefur/static/media/hero-neutral.61df7b67653e1c57681652cfa3f3ddc6.svg",
     "index.html": "/Arefur/index.html",
-    "main.1dbde989.css.map": "/Arefur/static/css/main.1dbde989.css.map",
-    "main.be941c51.js.map": "/Arefur/static/js/main.be941c51.js.map",
+    "main.94381542.css.map": "/Arefur/static/css/main.94381542.css.map",
+    "main.0bc8af8c.js.map": "/Arefur/static/js/main.0bc8af8c.js.map",
     "415.fb51c11d.chunk.js.map": "/Arefur/static/js/415.fb51c11d.chunk.js.map",
     "787.35dd0f9c.chunk.js.map": "/Arefur/static/js/787.35dd0f9c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1dbde989.css",
-    "static/js/main.be941c51.js"
+    "static/css/main.94381542.css",
+    "static/js/main.0bc8af8c.js"
   ]
 }
